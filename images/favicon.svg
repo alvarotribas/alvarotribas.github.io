@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Layered tile, same idea as the site's cards: green and yellow offsets behind a marine-blue face -->
+  <rect x="18" y="18" width="80" height="80" rx="16" fill="#f5c518"/>
+  <rect x="10" y="10" width="80" height="80" rx="16" fill="#0d9448"/>
+  <rect x="2"  y="2"  width="80" height="80" rx="16" fill="#14366f"/>
+  <!-- Serif monogram, centred on the blue face -->
+  <text x="42" y="65" text-anchor="middle"
+        font-family="Lora, Georgia, 'Times New Roman', serif"
+        font-size="64" font-weight="700" fill="#ffffff">A</text>
+</svg>
